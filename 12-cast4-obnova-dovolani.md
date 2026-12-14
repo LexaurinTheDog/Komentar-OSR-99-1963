@@ -888,7 +888,7 @@ Dovolání směřuje výlučně proti pravomocným rozhodnutím odvolacího soud
 ### Judikatura (orientačně)
 
 - **Nález ÚS Pl. ÚS 29/11** — zrušení dřívější úpravy „zásadního právního významu".
-- **Stanovisko NS sp. zn. 31 Cdo 4203/2015** — kritéria § 237 v novém znění.
+- **Stanovisko pléna ÚS sp. zn. Pl. ÚS-st. 45/16** — kritéria § 237 v novém znění (nevymezení předpokladů přípustnosti vede k odmítnutí dovolání; přípustnost i při odchylce od ustálené judikatury ÚS).
 
 ### F. Kazuistika
 

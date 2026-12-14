@@ -186,7 +186,7 @@ Jan Novák [podpis]
 
 **Klíčová podmínka — NALÉHAVÝ PRÁVNÍ ZÁJEM** (testovaný *de facto* ve dvou krocích):
 
-1. **Existuje jiný (lepší) způsob ochrany?** Pokud lze žalovat o plnění, určovací žaloba **není přípustná** — = **subsidiarita určovací žaloby**. ÚS opakovaně potvrzuje: kdo má nárok na plnění, **musí žalovat o plnění**, nikoli o určení (např. **nález I. ÚS 1107/03**).
+1. **Existuje jiný (lepší) způsob ochrany?** Pokud lze žalovat o plnění, určovací žaloba **není přípustná** — = **subsidiarita určovací žaloby**. NS opakovaně potvrzuje: kdo má nárok na plnění, **musí žalovat o plnění**, nikoli o určení (např. **usnesení NS 23 Cdo 984/2024**).
 
 2. **Brání rozhodnutí dalšímu sporu?** Určovací rozsudek musí **vyřešit budoucí nejistotu** — typicky bránit hrozícímu sporu, vyjasnit právní stav, zapsat změnu do veřejného rejstříku.
 
@@ -225,7 +225,7 @@ Jan Novák [podpis]
 - *Komentované ustanovení:* § 80 — určení, zda tu právo/poměr je či není, lze žalobou jen při naléhavém právním zájmu.
 - *Související ustanovení téhož zákona:* § 79 (náležitosti, určovací petit); § 159a (závaznost rozsudku); § 153 odst. 2.
 - *Související předpisy:* § 985 OZ (ochrana vlastnictví, žaloba na vyklizení); předpisy o katastru (zápis vlastnického práva na základě rozsudku).
-- *Judikatura:* NS 21 Cdo 58/2003 — na určení neplatnosti zástavní smlouvy zapsané v KN není naléhavý právní zájem; nejistotu odstraní jen určení, zda zástavní právo je či není. Pl. ÚS-st. 21/05 — určovací žalobu lze připustit i tam, kde by jinak šla žaloba na plnění, má-li rozhodnutí význam pro veřejné rejstříky. I. ÚS 1107/03 — kdo má nárok na plnění, musí zpravidla žalovat o plnění (subsidiarita určení).
+- *Judikatura:* NS 21 Cdo 58/2003 — na určení neplatnosti zástavní smlouvy zapsané v KN není naléhavý právní zájem; nejistotu odstraní jen určení, zda zástavní právo je či není. Pl. ÚS-st. 21/05 — určovací žalobu lze připustit i tam, kde by jinak šla žaloba na plnění, má-li rozhodnutí význam pro veřejné rejstříky. NS 23 Cdo 984/2024 — kdo má nárok na plnění, musí zpravidla žalovat o plnění (subsidiarita určení).
 
 **4. Subsumpce.** U cesty (a): naléhavý právní zájem je dán — rozsudek o určení vlastnictví se promítne do KN, vyřeší spor o zápis a předejde dalším sporům; jde o klasický příklad, kdy určení má přednost před plněním právě pro vazbu na veřejný rejstřík. U cesty (b): nárok na nájemné je nárokem na plnění; určovací žaloba o jeho existenci by byla nepřípustná (chybí naléhavý zájem), žalobce musí žalovat přímo o zaplacení.
 
@@ -235,7 +235,7 @@ Jan Novák [podpis]
 
 ### G. Protiargumenty a rizika
 
-- *„Určovací žaloba je univerzální a vždy přípustná."* Není: platí subsidiarita — lze-li žalovat na plnění, určení je zpravidla nepřípustné (I. ÚS 1107/03); výjimkou je vazba na veřejné rejstříky (Pl. ÚS-st. 21/05).
+- *„Určovací žaloba je univerzální a vždy přípustná."* Není: platí subsidiarita — lze-li žalovat na plnění, určení je zpravidla nepřípustné (NS 23 Cdo 984/2024); výjimkou je vazba na veřejné rejstříky (Pl. ÚS-st. 21/05).
 - *„Naléhavý zájem stačí tvrdit."* Žalobce jej musí prokázat; soud jej zkoumá průběžně a jeho absence vede k zamítnutí pro nedostatek věcné legitimace, nikoli k procesnímu odmítnutí.
 - Slabé místo: u nemovitostí je rozhodující přesná identifikace předmětu; vágní petit činí rozsudek nezpůsobilým k zápisu do KN.
 

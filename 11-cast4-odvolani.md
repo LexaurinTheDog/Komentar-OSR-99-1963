@@ -1134,7 +1134,7 @@ Odvolací soud projedná věc **v mezích**, ve kterých se odvolatel domáhá p
 
 ### Judikatura
 
-- **Nález ÚS I. ÚS 3236/12**, **R 19/2017 NS** — povinnost opakovat dokazování při změně skutkového stavu.
+- **Nález ÚS II. ÚS 1180/14**, **R 19/2017 NS** — povinnost opakovat dokazování při změně skutkového stavu.
 
 ### F. Kazuistika
 
@@ -1146,9 +1146,9 @@ Odvolací soud projedná věc **v mezích**, ve kterých se odvolatel domáhá p
 - *Komentované ustanovení:* § 213 odst. 1 (odvolací soud není vázán skutkovým stavem prvního stupně), odst. 2 (musí zopakovat dokazování, má-li za to, že z něj lze dospět k jinému skutkovému zjištění), odst. 3 (důkazy bez zjištění), odst. 4 (doplnění o navržené dosud neprovedené důkazy, s výjimkou rozsáhlého doplnění), odst. 5 (zákaz přihlížet k novotám v rozporu s § 205a/§ 211a).
 - *Související ustanovení téhož zákona:* § 122 (princip přímosti), § 132 (volné hodnocení důkazů), § 213a (kdo provádí dokazování), § 219a odst. 2 (zrušení pro potřebu rozsáhlého dokazování).
 - *Související předpisy:* Listina čl. 38 odst. 2 (právo na projednání věci, ústnost a přímost).
-- *Judikatura:* ÚS IV.ÚS 2661/14 a nález ÚS I. ÚS 3236/12, R 19/2017 NS (odvolací soud je povinen zopakovat důkazy provedené prvním stupněm, má-li z nich dospět k jinému skutkovému zjištění).
+- *Judikatura:* ÚS IV.ÚS 2661/14 a nález ÚS II. ÚS 1180/14, R 19/2017 NS (odvolací soud je povinen zopakovat důkazy provedené prvním stupněm, má-li z nich dospět k jinému skutkovému zjištění).
 
-**4. Subsumpce.** Odvolací soud chce změnit hodnocení věrohodnosti svědků → mění skutkové zjištění na základě týchž důkazů. Podle § 213 odst. 2 je proto povinen tyto důkazy (výslech svědků A i B) sám zopakovat; bez toho nesmí „od zeleného stolu" přehodnotit jejich věrohodnost (ÚS I. ÚS 3236/12). Nový znalecký posudek je dosud neprovedeným navrženým důkazem → odvolací soud jej doplní, ukáže-li se to potřebné (odst. 4), ledaže by šlo o rozsáhlé doplnění při zcela nedostatečném dokazování v prvním stupni.
+**4. Subsumpce.** Odvolací soud chce změnit hodnocení věrohodnosti svědků → mění skutkové zjištění na základě týchž důkazů. Podle § 213 odst. 2 je proto povinen tyto důkazy (výslech svědků A i B) sám zopakovat; bez toho nesmí „od zeleného stolu" přehodnotit jejich věrohodnost (ÚS II. ÚS 1180/14). Nový znalecký posudek je dosud neprovedeným navrženým důkazem → odvolací soud jej doplní, ukáže-li se to potřebné (odst. 4), ledaže by šlo o rozsáhlé doplnění při zcela nedostatečném dokazování v prvním stupni.
 
 **5. Řešení.** Chce-li odvolací soud změnit skutkový stav v neprospěch dosavadního hodnocení věrohodnosti, musí svědky sám vyslechnout (zopakovat dokazování, § 213 odst. 2); jinak je rozhodnutí zatíženo vadou porušující přímost a ústnost. Nový znalecký posudek může provést sám (§ 213a), nejde-li o rozsáhlé doplnění — pak je namístě zrušit a vrátit věc (§ 219a odst. 2). K novotám v rozporu s § 205a/§ 211a nepřihlíží (odst. 5).
 
@@ -1156,7 +1156,7 @@ Odvolací soud projedná věc **v mezích**, ve kterých se odvolatel domáhá p
 
 ### G. Protiargumenty a rizika
 
-- *Protiargument:* „Odvolací soud není vázán skutkovým stavem (odst. 1), může jej tedy změnit volně." — Odst. 1 je korigován odst. 2: ke změně skutkového zjištění z týchž důkazů je nutné jejich zopakování (ÚS I. ÚS 3236/12, R 19/2017).
+- *Protiargument:* „Odvolací soud není vázán skutkovým stavem (odst. 1), může jej tedy změnit volně." — Odst. 1 je korigován odst. 2: ke změně skutkového zjištění z týchž důkazů je nutné jejich zopakování (ÚS II. ÚS 1180/14, R 19/2017).
 - *Protiargument:* „Každý nově navržený důkaz musí odvolací soud provést." — Nikoli, jde-li o rozsáhlé doplnění při zcela nedostatečném dokazování v prvním stupni (odst. 4 in fine); pak se věc vrací (§ 219a odst. 2).
 - *Slabé místo:* Hranice mezi „přehodnocením věrohodnosti" (vyžaduje opakování) a pouhým „jiným právním hodnocením" (nevyžaduje) — chybné posouzení zakládá ústavněprávní vadu.
 

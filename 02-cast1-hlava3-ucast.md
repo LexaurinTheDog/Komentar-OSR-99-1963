@@ -42,7 +42,7 @@ Tlumočníka soud **ustanoví sám** (z úřední povinnosti, jakmile potřeba v
 ### Praktické dopady
 
 - **Rovnost ≠ stejné zacházení v každé situaci** — rovnost vyžaduje **přiměřené přizpůsobení** (typický příklad: účastníku s tělesným postižením soud musí zajistit přístup k jednání, účastníku v zahraničí prodloužit lhůtu apod.).
-- **Tlumočník pro slovenštinu** — judikatura NS i ÚS opakovaně (např. R 14/2014, NS sp. zn. 26 Cdo 1985/2017) konstatovala, že **mezi češtinou a slovenštinou není třeba tlumočníka**, jde-li o osobu, která jazyku rozumí. Toto pravidlo je v praxi využíváno často.
+- **Tlumočník pro slovenštinu** — judikatura NS i ÚS opakovaně (např. R 14/2014) konstatovala, že **mezi češtinou a slovenštinou není třeba tlumočníka**, jde-li o osobu, která jazyku rozumí. Toto pravidlo je v praxi využíváno často.
 - **Romština a další menšinové jazyky** — pokud účastník Rom čte a píše česky, tlumočníka mít nemusí; pokud nikoli, má na tlumočníka právo.
 - **Cizojazyčné listinné důkazy** — § 129 OSŘ vyžaduje úřední překlad, není to však předmět § 18 (jde o důkaz, ne o ústní jednání).
 
@@ -56,7 +56,7 @@ Tlumočníka soud **ustanoví sám** (z úřední povinnosti, jakmile potřeba v
 - *Komentované ustanovení:* § 18 odst. 1 (rovné možnosti k uplatnění práv) a odst. 2 (povinnost ustanovit tlumočníka, jakmile potřeba vyjde najevo).
 - *Související ustanovení téhož zákona:* § 1, § 6 (předvídatelnost, součinnost); § 141 odst. 2 (náklady tlumočníka nese stát); § 129 (úřední překlad listin — odlišná situace).
 - *Související předpisy:* čl. 37 odst. 3 a 4 LZPS; čl. 6 odst. 1 EÚLP; zákon č. 354/2019 Sb., o soudních tlumočnících; zákon č. 155/1998 Sb. (komunikační systémy neslyšících).
-- *Judikatura:* R 14/2014 a NS sp. zn. 26 Cdo 1985/2017 — mezi češtinou a slovenštinou tlumočníka netřeba, rozumí-li osoba jazyku; obecně nosný závěr ÚS, že odepření tlumočníka osobě, která jazyku nerozumí, je zásahem do práva na spravedlivý proces.
+- *Judikatura:* R 14/2014 — mezi češtinou a slovenštinou tlumočníka netřeba, rozumí-li osoba jazyku; obecně nosný závěr ÚS, že odepření tlumočníka osobě, která jazyku nerozumí, je zásahem do práva na spravedlivý proces.
 
 **4. Subsumpce.** Znak „mateřštinou je jiný než český jazyk" je splněn (vietnamština). Znak „potřeba vyšla v řízení najevo" je sporný — rozhoduje, zda z protokolu/záznamu plyne, že žalobce skutečně nerozuměl; pasivní znalost běžné češtiny nestačí, jde-li o porozumění procesnímu jednání. Znak „soud ustanoví" je obligatorní a bez návrhu (z úřední povinnosti).
 
